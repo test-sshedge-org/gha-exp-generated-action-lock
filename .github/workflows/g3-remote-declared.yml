@@ -1,0 +1,11 @@
+name: G3 like G2, with github-script also declared in a step that never runs
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - if: ${{ false }}
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+      - uses: test-sshedge-org/gha-exp-generated-action-provider/writes-remote@c15c553458f5e5fc3e488e59093617a7408b2ed2

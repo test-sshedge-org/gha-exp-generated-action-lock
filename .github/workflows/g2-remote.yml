@@ -1,0 +1,9 @@
+name: G2 remote action writes and runs a ./ action that uses github-script
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: test-sshedge-org/gha-exp-generated-action-provider/writes-remote@c15c553458f5e5fc3e488e59093617a7408b2ed2
